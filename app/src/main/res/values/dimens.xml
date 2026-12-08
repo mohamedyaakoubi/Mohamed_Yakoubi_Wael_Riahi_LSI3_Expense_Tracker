@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="gap">12dp</dimen>
+    <dimen name="radius_card">20dp</dimen>
+    <dimen name="radius_field">14dp</dimen>
+    <dimen name="fab_bottom_space">88dp</dimen>
+</resources>

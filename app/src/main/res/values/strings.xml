@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_transactions">Transactions</string>
+    <string name="nav_statistics">Stats</string>
+    <string name="nav_budgets">Budgets</string>
+    <string name="nav_settings">Réglages</string>
+
+    <!-- Commun -->
+    <string name="cancel">Annuler</string>
+    <string name="delete">Supprimer</string>
+    <string name="save">Enregistrer</string>
+    <string name="back">Retour</string>
+    <string name="income">Revenu</string>
+    <string name="expense">Dépense</string>
+    <string name="incomes">Revenus</string>
+    <string name="expenses">Dépenses</string>
+    <string name="no_data">Aucune donnée</string>
+    <string name="percent_value">%1$d %%</string>
+    <string name="previous_month">Mois précédent</string>
+    <string name="next_month">Mois suivant</string>
+    <string name="error_save">L’enregistrement a échoué. Réessayez.</string>
+    <string name="error_amount_required">Saisissez un montant</string>
+    <string name="error_amount_positive">Le montant doit être un nombre positif</string>
+    <string name="error_amount_too_big">Le montant est trop grand</string>
+    <plurals name="transaction_count">
+        <item quantity="one">%1$d transaction</item>
+        <item quantity="many">%1$d transactions</item>
+        <item quantity="other">%1$d transactions</item>
+    </plurals>
+
+    <!-- Accueil -->
+    <string name="dashboard_hello">Bonjour</string>
+    <string name="balance">Solde disponible</string>
+    <string name="total_income">Total revenus</string>
+    <string name="total_expense">Total dépenses</string>
+    <string name="month_summary">Résumé de %1$s</string>
+    <string name="net_savings">Épargne nette</string>
+    <string name="add_income">+ Revenu</string>
+    <string name="add_expense">+ Dépense</string>
+    <string name="recent_transactions">Transactions récentes</string>
+    <string name="see_all">Tout voir</string>
+    <string name="empty_recent">Aucune transaction pour l’instant. Ajoutez votre premier revenu ou votre première dépense.</string>
+
+    <!-- Transactions -->
+    <string name="search_hint">Rechercher une description</string>
+    <string name="all">Tous</string>
+    <string name="all_categories">Toutes les catégories</string>
+    <string name="suffix_income">" (revenu)"</string>
+    <string name="suffix_expense">" (dépense)"</string>
+    <string name="transaction_details">%1$s · %2$s</string>
+    <string name="empty_transactions">Aucune transaction ne correspond.</string>
+    <string name="long_press_hint">Appui long sur une ligne pour la supprimer</string>
+    <string name="add_transaction">Ajouter une transaction</string>
+    <string name="delete_transaction_title">Supprimer la transaction ?</string>
+    <string name="delete_transaction_message">« %1$s » sera supprimée définitivement.</string>
+    <string name="delete_transaction_simple">Cette transaction sera supprimée définitivement.</string>
+    <string name="transaction_deleted">Transaction supprimée</string>
+
+    <!-- Ajout / modification -->
+    <string name="new_transaction">Nouvelle transaction</string>
+    <string name="edit_transaction">Modifier la transaction</string>
+    <string name="amount">Montant</string>
+    <string name="category">Catégorie</string>
+    <string name="date">Date</string>
+    <string name="description">Description</string>
+    <string name="error_description_required">Saisissez une description</string>
+    <string name="error_description_long">%1$d caractères au maximum</string>
+    <string name="error_date_required">Choisissez une date</string>
+    <string name="error_category_required">Choisissez une catégorie</string>
+    <string name="transaction_added">Transaction ajoutée</string>
+    <string name="transaction_updated">Transaction modifiée</string>
+    <string name="transaction_not_found">Cette transaction n’existe plus</string>
+
+    <!-- Statistiques -->
+    <string name="statistics_title">Statistiques</string>
+    <string name="savings_rate">Vous gardez %1$d %% de vos revenus</string>
+    <string name="savings_rate_none">Aucun revenu ce mois-ci</string>
+    <string name="spending_by_category">Dépenses par catégorie</string>
+    <string name="income_vs_expense">Revenus et dépenses (6 mois)</string>
+
+    <!-- Budgets -->
+    <string name="budgets_title">Budgets</string>
+    <string name="budget_general">Budget général</string>
+    <string name="budget_spent_of">%1$s dépensés sur %2$s</string>
+    <string name="budget_remaining">Reste : %1$s</string>
+    <string name="budget_over">Dépassement : %1$s</string>
+    <string name="budget_warning_near">Attention : vous avez utilisé plus de %1$d %% du budget</string>
+    <string name="budget_warning_exceeded">Budget dépassé !</string>
+    <string name="empty_budgets">Aucun budget pour ce mois. Touchez + pour en créer un.</string>
+    <string name="new_budget">Nouveau budget</string>
+    <string name="edit_budget">Modifier le budget</string>
+    <string name="budget_limit">Limite mensuelle</string>
+    <string name="budget_for_month">Mois</string>
+    <string name="error_budget_exists">Un budget existe déjà pour ce choix et ce mois</string>
+    <string name="budget_added">Budget créé</string>
+    <string name="budget_updated">Budget modifié</string>
+    <string name="delete_budget_title">Supprimer le budget ?</string>
+    <string name="delete_budget_message">Le budget « %1$s » sera supprimé. Vos transactions restent.</string>
+    <string name="budget_deleted">Budget supprimé</string>
+    <string name="add_budget">Ajouter un budget</string>
+    <string name="edit">Modifier</string>
+
+    <!-- Réglages -->
+    <string name="settings_title">Réglages</string>
+    <string name="preferences">Préférences</string>
+    <string name="currency">Devise</string>
+    <string name="alert_threshold">Alerte de budget à partir de</string>
+    <string name="confirm_delete">Confirmer avant de supprimer une transaction</string>
+    <string name="data">Données</string>
+    <string name="data_stored">Données enregistrées sur ce téléphone (SQLite)</string>
+    <string name="clear_data">Effacer toutes les données</string>
+    <string name="clear_data_title">Effacer toutes les données ?</string>
+    <string name="clear_data_message">Toutes les transactions et tous les budgets seront supprimés. Cette action est définitive.</string>
+    <string name="clear_data_confirm">Tout effacer</string>
+    <string name="data_cleared">Toutes les données sont effacées</string>
+    <string name="about">À propos</string>
+    <string name="about_text">Expense Tracker aide à suivre ses revenus, ses dépenses et ses budgets. L’application fonctionne sans Internet.</string>
+    <string name="version_label">Version %1$s</string>
+    <string name="about_course">Projet de développement mobile · Java, XML et SQLite</string>
+</resources>
