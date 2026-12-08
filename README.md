@@ -168,4 +168,3 @@ Mohamed Yakoubi et Wael Riahi, LSI3, cours de développement mobile, 2026-2027.
 
 Projet universitaire. Tous droits réservés.
 
-Dernière mise à jour du README : 2026-12-08.
